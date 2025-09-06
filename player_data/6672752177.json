@@ -1,0 +1,18 @@
+{
+    "user_id": 6672752177,
+    "user_name": "\u2115\ud835\udd52\ud835\udd63\ud835\udd66\ud835\udd65\ud835\udd60",
+    "player_hp": 100,
+    "player_max_hp": 100,
+    "rival_king_hp": 80,
+    "rival_king_max_hp": 80,
+    "stage": "king_duel",
+    "army": [],
+    "formation": {
+        "leader": null,
+        "side_champ_1": null,
+        "side_champ_2": null,
+        "defender_1": null,
+        "defender_2": null,
+        "healer": null
+    }
+}

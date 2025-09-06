@@ -1,0 +1,250 @@
+{
+    "user_id": 6656061037,
+    "user_name": "[\ud80c\udd00]\uff2b\u4e48\uff2e\uff25\uff2bI",
+    "player_hp": 59,
+    "player_max_hp": 100,
+    "rival_king_hp": 16,
+    "rival_king_max_hp": 80,
+    "stage": "kingdom_hub",
+    "army": [
+        {
+            "id": "HUM001",
+            "name": "Sir Kael",
+            "race": "Human",
+            "class": "Knight",
+            "element": "Light",
+            "position": [
+                "Leader",
+                "Side Champ"
+            ],
+            "stats": {
+                "hp": 250,
+                "str": 30,
+                "def": 35,
+                "speed": 20,
+                "crit_rate": 15,
+                "dodge_rate": 10
+            },
+            "total_power": 492
+        },
+        {
+            "id": "ORC001",
+            "name": "Grommash",
+            "race": "Orc",
+            "class": "Warlord",
+            "element": "Earth",
+            "position": [
+                "Leader",
+                "Side Champ"
+            ],
+            "stats": {
+                "hp": 300,
+                "str": 45,
+                "def": 25,
+                "speed": 15,
+                "crit_rate": 20,
+                "dodge_rate": 5
+            },
+            "total_power": 507
+        },
+        {
+            "id": "ELF001",
+            "name": "Elara",
+            "race": "Elf",
+            "class": "Ranger",
+            "element": "Wind",
+            "position": [
+                "Side Champ",
+                "Leader"
+            ],
+            "stats": {
+                "hp": 180,
+                "str": 35,
+                "def": 20,
+                "speed": 40,
+                "crit_rate": 25,
+                "dodge_rate": 20
+            },
+            "total_power": 683
+        },
+        {
+            "id": "DEM001",
+            "name": "Zarthus",
+            "race": "Demon",
+            "class": "Executioner",
+            "element": "Fire",
+            "position": [
+                "Side Champ"
+            ],
+            "stats": {
+                "hp": 200,
+                "str": 55,
+                "def": 15,
+                "speed": 25,
+                "crit_rate": 30,
+                "dodge_rate": 10
+            },
+            "total_power": 652
+        },
+        {
+            "id": "DWA001",
+            "name": "Borin Stonehand",
+            "race": "Dwarf",
+            "class": "Guardian",
+            "element": "Earth",
+            "position": [
+                "Defender"
+            ],
+            "stats": {
+                "hp": 400,
+                "str": 20,
+                "def": 50,
+                "speed": 10,
+                "crit_rate": 5,
+                "dodge_rate": 5
+            },
+            "total_power": 370
+        },
+        {
+            "id": "GOL001",
+            "name": "Aegis",
+            "race": "Golem",
+            "class": "Bulwark",
+            "element": "Steel",
+            "position": [
+                "Defender"
+            ],
+            "stats": {
+                "hp": 500,
+                "str": 15,
+                "def": 60,
+                "speed": 5,
+                "crit_rate": 0,
+                "dodge_rate": 0
+            },
+            "total_power": 295
+        },
+        {
+            "id": "HUM002",
+            "name": "Captain Eva",
+            "race": "Human",
+            "class": "Phalanx",
+            "element": "Water",
+            "position": [
+                "Defender"
+            ],
+            "stats": {
+                "hp": 350,
+                "str": 25,
+                "def": 45,
+                "speed": 15,
+                "crit_rate": 10,
+                "dodge_rate": 10
+            },
+            "total_power": 467
+        },
+        {
+            "id": "HUM003",
+            "name": "Lyra the Pure",
+            "race": "Human",
+            "class": "Cleric",
+            "element": "Light",
+            "position": [
+                "Healer"
+            ],
+            "stats": {
+                "hp": 150,
+                "str": 10,
+                "def": 25,
+                "speed": 30,
+                "crit_rate": 5,
+                "dodge_rate": 15
+            },
+            "total_power": 362
+        },
+        {
+            "id": "ELF002",
+            "name": "Faelan",
+            "race": "Elf",
+            "class": "Druid",
+            "element": "Nature",
+            "position": [
+                "Healer"
+            ],
+            "stats": {
+                "hp": 130,
+                "str": 15,
+                "def": 20,
+                "speed": 35,
+                "crit_rate": 10,
+                "dodge_rate": 20
+            },
+            "total_power": 466
+        },
+        {
+            "id": "ANG001",
+            "name": "Seraphiel",
+            "race": "Angel",
+            "class": "Priest",
+            "element": "Holy",
+            "position": [
+                "Healer"
+            ],
+            "stats": {
+                "hp": 180,
+                "str": 5,
+                "def": 30,
+                "speed": 25,
+                "crit_rate": 0,
+                "dodge_rate": 10
+            },
+            "total_power": 261
+        },
+        {
+            "id": "UND001",
+            "name": "Kaelen the Shade",
+            "race": "Undead",
+            "class": "Assassin",
+            "element": "Shadow",
+            "position": [
+                "Side Champ"
+            ],
+            "stats": {
+                "hp": 160,
+                "str": 40,
+                "def": 15,
+                "speed": 50,
+                "crit_rate": 35,
+                "dodge_rate": 25
+            },
+            "total_power": 844
+        },
+        {
+            "id": "BEA001",
+            "name": "Fenris",
+            "race": "Beast",
+            "class": "Hunter",
+            "element": "Nature",
+            "position": [
+                "Side Champ"
+            ],
+            "stats": {
+                "hp": 220,
+                "str": 38,
+                "def": 22,
+                "speed": 38,
+                "crit_rate": 20,
+                "dodge_rate": 15
+            },
+            "total_power": 601
+        }
+    ],
+    "formation": {
+        "leader": "ELF001",
+        "side_champ_1": null,
+        "side_champ_2": null,
+        "defender_1": null,
+        "defender_2": null,
+        "healer": null
+    }
+}

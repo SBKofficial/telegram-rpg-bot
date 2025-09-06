@@ -1,0 +1,98 @@
+{
+    "user_id": 6590055256,
+    "user_name": "| \u2022 \ud835\udd6f\ud835\udd94\ud835\udd92\ud835\udd86\ud835\udd8e\ud835\udd93 \u2022 |",
+    "player_hp": 6,
+    "player_max_hp": 100,
+    "rival_king_hp": 8,
+    "rival_king_max_hp": 80,
+    "stage": "kingdom_hub",
+    "army": [
+        {
+            "id": "ELF001",
+            "name": "Elara",
+            "race": "Elf",
+            "class": "Ranger",
+            "element": "Wind",
+            "position": [
+                "Side Champ",
+                "Leader"
+            ],
+            "stats": {
+                "hp": 180,
+                "str": 35,
+                "def": 20,
+                "speed": 40,
+                "crit_rate": 25,
+                "dodge_rate": 20
+            },
+            "total_power": 683
+        },
+        {
+            "id": "HUM001",
+            "name": "Sir Kael",
+            "race": "Human",
+            "class": "Knight",
+            "element": "Light",
+            "position": [
+                "Leader",
+                "Side Champ"
+            ],
+            "stats": {
+                "hp": 250,
+                "str": 30,
+                "def": 35,
+                "speed": 20,
+                "crit_rate": 15,
+                "dodge_rate": 10
+            },
+            "total_power": 492
+        },
+        {
+            "id": "DWA001",
+            "name": "Borin Stonehand",
+            "race": "Dwarf",
+            "class": "Guardian",
+            "element": "Earth",
+            "position": [
+                "Defender"
+            ],
+            "stats": {
+                "hp": 400,
+                "str": 20,
+                "def": 50,
+                "speed": 10,
+                "crit_rate": 5,
+                "dodge_rate": 5
+            },
+            "total_power": 370
+        },
+        {
+            "id": "HUM003",
+            "name": "Lyra the Pure",
+            "race": "Human",
+            "class": "Cleric",
+            "element": "Light",
+            "position": [
+                "Healer"
+            ],
+            "stats": {
+                "hp": 150,
+                "str": 10,
+                "def": 25,
+                "speed": 30,
+                "crit_rate": 5,
+                "dodge_rate": 15
+            },
+            "total_power": 362
+        }
+    ],
+    "formation": {
+        "leader": "ELF001",
+        "side_champ_1": null,
+        "side_champ_2": null,
+        "defender_1": null,
+        "defender_2": null,
+        "healer": null,
+        "side": "champ"
+    }
+}
